@@ -1,0 +1,46 @@
+{
+  "name": "medical-site-audit",
+  "version": "1.0.0",
+  "description": "Zero-dependency MIT CLI that audits medical, dental, and therapy practice websites for third-party tracking pixels, security headers, basic WCAG checks, MedicalClinic JSON-LD, AI crawler robots.txt rules, and /llms.txt.",
+  "type": "module",
+  "main": "./src/audit.mjs",
+  "bin": {
+    "medical-site-audit": "./bin/medical-site-audit.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node ./test/audit.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "healthcare",
+    "medical",
+    "hipaa",
+    "privacy",
+    "tracking-pixel",
+    "wcag",
+    "accessibility",
+    "json-ld",
+    "schema-org",
+    "llms-txt",
+    "seo",
+    "geo"
+  ],
+  "homepage": "https://medwebdesk.com/resources/medical-website-readiness-scorecard/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jason11758/medical-site-audit.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jason11758/medical-site-audit/issues"
+  },
+  "license": "MIT",
+  "author": "MedWebDesk <hello@medwebdesk.com>"
+}
